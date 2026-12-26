@@ -15,5 +15,3 @@ Think of it as fast food for digital marketing: a set menu, a low price, made in
 ## Status
 
 In progress. The businesses, people and numbers shown are invented, and the demo's payments, messages and Google sign-in are simulated.
-
-This repository is a showcase. The product's source code is private.
